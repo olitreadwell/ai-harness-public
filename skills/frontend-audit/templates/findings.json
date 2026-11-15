@@ -1,0 +1,53 @@
+{
+  "audit": {
+    "target": "https://example.com",
+    "repo": "owner/name",
+    "sourceCommit": "<sha>",
+    "date": "YYYY-MM-DD",
+    "status": "report-only",
+    "checklists": [
+      {
+        "name": "Front-End Checklist",
+        "commit": "e8d14d049010e2ce25afcd5e8609dfcbbe63e47e",
+        "transport": "MCP 2.0.1"
+      }
+    ],
+    "tools": ["Lighthouse 13", "axe-core", "W3C Nu", "Playwright"],
+    "scores": {
+      "home": {
+        "performance": 99,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 100
+      }
+    }
+  },
+  "findings": [
+    {
+      "id": "A11Y-EXAMPLE",
+      "title": "One sentence",
+      "status": "accepted",
+      "priority": "high",
+      "confidence": "high",
+      "rules": ["rule-slug", "WCAG 2.4.1"],
+      "scope": ["/"],
+      "evidence": ["A command, browser action, or source observation."],
+      "issueFile": "issues/01-example.md",
+      "fingerprint": "audit/frontend-checklist/example/v1",
+      "agentReady": true
+    }
+  ],
+  "needsVerification": [],
+  "rejected": [
+    {
+      "rule": "rule-slug",
+      "reason": "Why the rule does not apply or the measured value is zero."
+    }
+  ],
+  "deferred": [
+    {
+      "item": "A low-value improvement",
+      "reason": "Why it is deferred and who owns it."
+    }
+  ]
+}

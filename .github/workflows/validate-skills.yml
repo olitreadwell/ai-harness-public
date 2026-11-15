@@ -1,0 +1,33 @@
+name: Validate skills
+
+# Runs the same gate as `bash tests/check.sh` locally, so a skill is checked
+# against the Agent Skills spec while it is still a PR instead of after it has
+# been symlinked into every tool's skills directory on the machine.
+# PyYAML is the only dependency. Errors exit 1, warnings print and pass.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-skills-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-skills:
+    name: Validate skills
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install PyYAML
+        run: pip install pyyaml
+      - name: Run tests/check.sh
+        run: bash tests/check.sh

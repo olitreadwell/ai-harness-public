@@ -1,0 +1,304 @@
+{
+ "maintained_by": "hand",
+ "updated": "2026-09-14",
+ "note": "Structural tells that no word list can express: negation formulas, participles, chat residue, formatting habits. Category names match the headings on Wikipedia:Signs of AI writing wherever a heading covers the pattern, so a hit points at its source. scripts/sync-tells.py reports when the upstream page changes; re-read these against the page when it does. `gate` marks the patterns that must not ship in a published artifact (PR bodies, commit messages, tickets); the rest are advisory.",
+ "patterns": [
+  {
+   "id": "negative-parallelism",
+   "category": "Negative parallelisms",
+   "source": "Wikipedia:Signs of AI writing, Negative parallelisms",
+   "tier": "strong",
+   "gate": true,
+   "regex": "\\bnot (?:just|only|merely|simply)\\b[^.!?\\n]{0,80}?\\b(?:but|it'?s|they'?re)\\b",
+   "fix": "State the positive claim on its own. Keep the negative half only when it corrects something the reader believes."
+  },
+  {
+   "id": "negative-parallelism-rather-than",
+   "category": "Negative parallelisms",
+   "source": "Wikipedia:Signs of AI writing, Negative parallelisms",
+   "tier": "strong",
+   "gate": true,
+   "regex": "\\bnot\\b[^.!?\\n]{0,60}?\\brather than\\b",
+   "fix": "State the positive claim on its own."
+  },
+  {
+   "id": "negative-tail",
+   "category": "Negative parallelisms",
+   "source": "humanizer (blader), Not X but Y",
+   "tier": "weak",
+   "gate": false,
+   "regex": ",\\s*(?:no|not)\\s+[a-z]{3,12}(?:ing)?\\.\\s*$",
+   "fix": "A clipped negative tail adds weight without adding a claim. Fold it into the sentence."
+  },
+  {
+   "id": "copulative-avoidance",
+   "category": "Avoidance of basic copulatives",
+   "source": "Wikipedia:Signs of AI writing, Avoidance of basic copulatives",
+   "tier": "strong",
+   "gate": true,
+   "regex": "\\b(?:serves? as|stands? as|functions? as|operates? as)\\b",
+   "fix": "Use is or are when that is what you mean."
+  },
+  {
+   "id": "vague-connection",
+   "category": "Vague expression of connection or association",
+   "source": "Wikipedia:Signs of AI writing, Vague expression of connection or association",
+   "tier": "strong",
+   "gate": true,
+   "regex": "\\b(?:in connection with|in connection to|connected (?:with|to)|in association with)\\b",
+   "fix": "Name the relationship. Who did what, and when."
+  },
+  {
+   "id": "significance-role",
+   "category": "Undue emphasis on significance, legacy, and broader trends",
+   "source": "Wikipedia:Signs of AI writing, Undue emphasis on significance",
+   "tier": "strong",
+   "gate": true,
+   "regex": "\\b(?:crucial|pivotal|vital|significant|key|important) (?:role|moment|turning point|factor)\\b",
+   "fix": "Replace with the specific fact that makes it matter."
+  },
+  {
+   "id": "significance-testament",
+   "category": "Undue emphasis on significance, legacy, and broader trends",
+   "source": "Wikipedia:Signs of AI writing, Undue emphasis on significance",
+   "tier": "strong",
+   "gate": true,
+   "regex": "\\b(?:is|stands? as|serves? as) a (?:testament|reminder)\\b",
+   "fix": "Say what happened instead."
+  },
+  {
+   "id": "significance-underscore",
+   "category": "Undue emphasis on significance, legacy, and broader trends",
+   "source": "Wikipedia:Signs of AI writing, Undue emphasis on significance",
+   "tier": "strong",
+   "gate": true,
+   "regex": "\\bunderscor(?:es|ed|ing)\\b",
+   "fix": "Use show or state, or cut the sentence and keep the fact."
+  },
+  {
+   "id": "ing-tail",
+   "category": "Superficial analyses",
+   "source": "Wikipedia:Signs of AI writing, Superficial analyses",
+   "tier": "strong",
+   "gate": true,
+   "regex": "\\b(?:highlighting|underscoring|emphasizing|ensuring|reflecting|symbolizing|showcasing|fostering|cultivating|encompassing|enhancing|demonstrating|illustrating)\\b",
+   "fix": "Cut the participle clause. If the point matters, state it as a fact with evidence."
+  },
+  {
+   "id": "aphorism",
+   "category": "Sayings that sound deep",
+   "source": "humanizer (blader), Sayings that sound deep",
+   "tier": "weak",
+   "gate": false,
+   "regex": "\\b(?:the real question is|at its core|what really matters|the deeper issue|the heart of the matter|fundamentally,)\\b",
+   "fix": "Replace the saying with the specific claim."
+  },
+  {
+   "id": "staged-run-up",
+   "category": "Staged run-up before the point",
+   "source": "humanizer (blader), Staged run-up",
+   "tier": "strong",
+   "gate": true,
+   "regex": "\\b(?:let'?s dive (?:in|into)|let'?s explore|let'?s break this down|here'?s what you need to know|without further ado|here'?s the thing|the thing is|real talk)\\b",
+   "fix": "Delete the run-up. Start at the point."
+  },
+  {
+   "id": "chat-residue",
+   "category": "Collaborative communication",
+   "source": "Wikipedia:Signs of AI writing, Collaborative communication",
+   "tier": "strong",
+   "gate": true,
+   "regex": "\\b(?:here'?s a|would you like|i hope this helps|let me know if|in this section, we will|this paper presents|of course!|certainly!|you'?re absolutely right|anything else)\\b",
+   "fix": "Delete it. It is conversation with the prompter, not content."
+  },
+  {
+   "id": "chat-artifact",
+   "category": "Knowledge-cutoff disclaimers",
+   "source": "Wikipedia:Signs of AI writing, Knowledge-cutoff disclaimers",
+   "tier": "strong",
+   "gate": true,
+   "regex": "\\b(?:as an? (?:ai|large) language model|up to my last training update|as of my last knowledge update|my knowledge cutoff)\\b",
+   "fix": "Delete it."
+  },
+  {
+   "id": "didactic-disclaimer",
+   "category": "Didactic disclaimers",
+   "source": "Wikipedia:Signs of AI writing, Didactic disclaimers (historical)",
+   "tier": "historical",
+   "gate": true,
+   "regex": "\\bit (?:is|'s) (?:important|critical|crucial|essential|worth|vital) to (?:note|recognize|mention|remember|consider)\\b",
+   "fix": "Delete the phrase. The sentence after it is the content."
+  },
+  {
+   "id": "vague-attribution",
+   "category": "Vague attributions and overgeneralization of opinions",
+   "source": "Wikipedia:Signs of AI writing, Vague attributions",
+   "tier": "weak",
+   "gate": true,
+   "regex": "\\b(?:studies have shown|many argue|experts say|experts argue|it has been described as|some critics argue|research shows|it is widely believed|observers have cited|industry reports)\\b",
+   "fix": "Name the source or drop the claim."
+  },
+  {
+   "id": "challenges-template",
+   "category": "Outline-like conclusions about challenges and future prospects",
+   "source": "Wikipedia:Signs of AI writing, Outline-like conclusions",
+   "tier": "weak",
+   "gate": true,
+   "regex": "\\b(?:despite (?:its|these|the|numerous|[a-z]+) challenges|faces (?:several|many|numerous) challenges|future outlook|challenges and legacy)\\b",
+   "fix": "Say what the challenges are, or say nothing."
+  },
+  {
+   "id": "summary-opener",
+   "category": "Section summaries",
+   "source": "Wikipedia:Signs of AI writing, Section summaries (historical)",
+   "tier": "historical",
+   "gate": true,
+   "regex": "\\b(?:in conclusion|in summary|to sum up|to conclude|overall,)\\b",
+   "fix": "Cut summaries that add no new information."
+  },
+  {
+   "id": "placeholder",
+   "category": "Phrasal templates and placeholder text",
+   "source": "Wikipedia:Signs of AI writing, Phrasal templates",
+   "tier": "weak",
+   "gate": true,
+   "regex": "\\[(?:insert|describe|link|your name|specific|placeholder|todo|tbd)[^\\]]*\\]",
+   "fix": "Fill it or delete it."
+  },
+  {
+   "id": "thematic-break",
+   "category": "Thematic breaks between sections",
+   "source": "Wikipedia:Signs of AI writing, Thematic breaks",
+   "tier": "weak",
+   "gate": true,
+   "regex": "^\\s*-{4,}\\s*$",
+   "fix": "Use a heading or drop it."
+  },
+  {
+   "id": "overuse-of-em-dashes",
+   "category": "Overuse of em dashes",
+   "source": "Wikipedia:Signs of AI writing, Overuse of em dashes",
+   "tier": "weak",
+   "gate": true,
+   "regex": "—",
+   "fix": "Use a comma, a colon, or two sentences. One is fine; a pattern is not."
+  },
+  {
+   "id": "title-case-heading",
+   "category": "Title case",
+   "source": "Wikipedia:Signs of AI writing, Title case",
+   "tier": "weak",
+   "gate": false,
+   "regex": "^#{1,6} (?:[A-Z][a-z]+ ){3,}[A-Z][a-z]+\\b",
+   "fix": "Use sentence case unless the house style is title case."
+  },
+  {
+   "id": "bold-label-list",
+   "category": "Inline-header vertical lists",
+   "source": "Wikipedia:Signs of AI writing, Inline-header vertical lists",
+   "tier": "weak",
+   "gate": false,
+   "regex": "^\\s*[-*] \\*\\*[^*]+\\*\\*\\s*[:\\-]",
+   "fix": "Drop the bold label and write the item."
+  },
+  {
+   "id": "emoji-formatting",
+   "category": "Emoji as formatting",
+   "source": "Wikipedia:Signs of AI writing, Emoji as formatting",
+   "tier": "weak",
+   "gate": false,
+   "regex": "^\\s*(?:#{1,6}|[-*]|\\*\\*)?\\s*[\\U0001F300-\\U0001FAFF\\u2600-\\u27BF]",
+   "fix": "Remove emoji from prose and headings."
+  },
+  {
+   "id": "wordy-construction",
+   "category": "Syntax",
+   "source": "Wikipedia:Signs of AI writing, Syntax",
+   "tier": "weak",
+   "gate": false,
+   "regex": "\\b(?:in order to|as a result of|the fact that|all of the)\\b",
+   "fix": "Use to, because, that, or all."
+  },
+  {
+   "id": "stiff-verb",
+   "category": "Syntax",
+   "source": "Wikipedia:Signs of AI writing, Syntax",
+   "tier": "weak",
+   "gate": false,
+   "regex": "\\b(?:utiliz(?:e|es|ed|ing)|authored|relocated|attempted|passed away|commenced)\\b",
+   "fix": "Use the plain verb: used, wrote, moved, tried, died, started."
+  },
+  {
+   "id": "one-line-closer",
+   "category": "One-line closers and dramatic fragments",
+   "source": "humanizer (blader), One-line closers",
+   "tier": "weak",
+   "gate": false,
+   "regex": "^\\s*(?:that is the real win|let that sink in|read that again|this is the part that matters)\\.?\\s*$",
+   "fix": "Fold the line into the point it repeats, or cut it."
+  },
+  {
+   "id": "aphorism-formula",
+   "category": "Aphorism formula",
+   "source": "Oli style review, 2026-11",
+   "tier": "strong",
+   "gate": true,
+   "regex": "\\b(?:is|are)\\s+the\\s+(?:work|test|job|part(?:\\s+I\\s+would\\s+\\w+)?|thing)\\b[^.!?\\n]{0,40}[.!?]\\s+[A-Z]",
+   "fix": "Drop the short assertion and state the concrete task, number or result. Do not follow it with a general maxim."
+  },
+  {
+   "id": "aphorism-formula-what-i-would",
+   "category": "Aphorism formula",
+   "source": "Oli style review, 2026-11",
+   "tier": "strong",
+   "gate": true,
+   "regex": "\\bis\\s+what\\s+I\\s+would\\s+\\w+\\b[^.!?\\n]{0,30}[.!?]\\s+[A-Z]",
+   "fix": "Name the task in plain language. Do not set up a personal claim and pay it off with a maxim."
+  },
+  {
+   "id": "aphorism-formula-evaluative",
+   "category": "Aphorism formula",
+   "source": "Oli style review, 2026-11",
+   "tier": "strong",
+   "gate": true,
+   "regex": "\\b(?:is|are|was|were)\\s+(?:a|an)\\s+(?:strong|useful|good|healthy|long-running|systems)\\s+(?:result|signal|record|archive|direction|pairing|use|fit|start|example|number|way|piece|model|test)\\b[^.!?\\n]{0,70}[.!?]\\s+[A-Z]",
+   "fix": "Drop the evaluative label. State the number, result or task on its own."
+  },
+  {
+   "id": "aphorism-formula-is-what-makes",
+   "category": "Aphorism formula",
+   "source": "Oli style review, 2026-11",
+   "tier": "strong",
+   "gate": true,
+   "regex": "\\bis\\s+what\\s+makes\\b",
+   "fix": "Say what the thing does. Do not turn it into a general rule."
+  },
+  {
+   "id": "aphorism-formula-that-is",
+   "category": "Aphorism formula",
+   "source": "Oli style review, 2026-11",
+   "tier": "strong",
+   "gate": true,
+   "regex": "\\bThat\\s+is\\s+(?:the|how|what|why|more|where)\\b[^.!?\\n]{0,70}[.!?]",
+   "fix": "Cut the pointer sentence. Keep the fact before it or replace it with a specific detail."
+  },
+  {
+   "id": "aphorism-formula-useful-part",
+   "category": "Aphorism formula",
+   "source": "Oli style review, 2026-11",
+   "tier": "strong",
+   "gate": true,
+   "regex": "\\bis\\s+the\\s+useful\\s+part\\b|\\bthe\\s+useful\\s+part\\b|\\bneeds\\s+a\\s+check\\b|\\bdoing\\s+a\\s+lot\\s+of\\s+work\\b",
+   "fix": "Name the part and what it does. Drop the verdict."
+  },
+  {
+   "id": "aphorism-formula-number-should",
+   "category": "Aphorism formula",
+   "source": "Oli style review, 2026-11",
+   "tier": "strong",
+   "gate": true,
+   "regex": "\\bis\\s+the\\s+number\\s+that\\s+should\\b|\\bhas\\s+one\\s+job\\b|\\bis\\s+a\\s+systems\\s+problem\\b|\\bis\\s+how\\s+you\\b|\\bis\\s+easy\\s+to\\s+take\\s+for\\s+granted\\b",
+   "fix": "Replace the maxim with the concrete task, number or result."
+  }
+ ]
+}

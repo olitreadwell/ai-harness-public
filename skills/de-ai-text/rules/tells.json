@@ -1,0 +1,419 @@
+{
+  "generated_by": "scripts/sync-tells.py",
+  "generated_at": "2026-09-13T20:50:22+00:00",
+  "source": {
+    "title": "Wikipedia:Signs of AI writing",
+    "url": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+    "revid": 1374467046,
+    "revision_timestamp": "2026-09-12T06:20:55Z",
+    "revision_user": "Yue"
+  },
+  "tiers": {
+    "strong": "act on one sighting",
+    "weak": "needs company from other tells in the same passage",
+    "historical": "the source page keeps this only as a past pattern",
+    "ineffective": "the source page says this does not indicate AI writing"
+  },
+  "sections": [
+    {
+      "section": "Undue emphasis on significance, legacy, and broader trends",
+      "path": ["Content", "Undue emphasis on significance, legacy, and broader trends"],
+      "box": 1,
+      "tier": "strong",
+      "terms": [
+        "stands/serves as",
+        "is a testament/reminder",
+        "a crucial/pivotal/vital/significant/key role/moment",
+        "underscores/highlights its importance/significance",
+        "reflects broader",
+        "symbolizing its ongoing/enduring/lasting",
+        "contributing to the",
+        "setting the stage for",
+        "marking/shaping the",
+        "represents/marks a shift",
+        "key turning point",
+        "evolving landscape",
+        "focal point",
+        "indelible mark",
+        "deeply rooted"
+      ],
+      "matchable": [
+        "reflects broader",
+        "contributing to the",
+        "setting the stage for",
+        "key turning point",
+        "evolving landscape",
+        "focal point",
+        "indelible mark",
+        "deeply rooted"
+      ],
+      "contextual": [],
+      "reference_only": [
+        "stands/serves as",
+        "is a testament/reminder",
+        "a crucial/pivotal/vital/significant/key role/moment",
+        "underscores/highlights its importance/significance",
+        "symbolizing its ongoing/enduring/lasting",
+        "marking/shaping the",
+        "represents/marks a shift"
+      ]
+    },
+    {
+      "section": "Undue emphasis on significance, legacy, and broader trends",
+      "path": ["Content", "Undue emphasis on significance, legacy, and broader trends"],
+      "box": 2,
+      "tier": "weak",
+      "terms": [
+        "independent coverage",
+        "local/regional/national/[country name] media outlets",
+        "music/business/tech outlets",
+        "trade publications",
+        "cited/featured/profiled in",
+        "written by a leading expert",
+        "active social media presence"
+      ],
+      "matchable": [
+        "independent coverage",
+        "trade publications",
+        "written by a leading expert",
+        "active social media presence"
+      ],
+      "contextual": [],
+      "reference_only": [
+        "local/regional/national/[country name] media outlets",
+        "music/business/tech outlets",
+        "cited/featured/profiled in"
+      ]
+    },
+    {
+      "section": "Superficial analyses",
+      "path": ["Content", "Superficial analyses"],
+      "box": 1,
+      "tier": "strong",
+      "terms": [
+        "highlighting/underscoring/emphasizing ...",
+        "ensuring ...",
+        "reflecting/symbolizing ...",
+        "contributing to ...",
+        "cultivating/fostering ...",
+        "encompassing ...",
+        "enhancing ...",
+        "valuable insights",
+        "align/resonate with"
+      ],
+      "matchable": ["valuable insights"],
+      "contextual": [],
+      "reference_only": [
+        "highlighting/underscoring/emphasizing ...",
+        "ensuring ...",
+        "reflecting/symbolizing ...",
+        "contributing to ...",
+        "cultivating/fostering ...",
+        "encompassing ...",
+        "enhancing ...",
+        "align/resonate with"
+      ]
+    },
+    {
+      "section": "Superficial analyses",
+      "path": ["Content", "Superficial analyses"],
+      "box": 2,
+      "tier": "weak",
+      "terms": [
+        "boasts a",
+        "vibrant",
+        "rich",
+        "profound",
+        "enhancing",
+        "showcasing",
+        "exemplifies",
+        "commitment to",
+        "natural beauty",
+        "nestled",
+        "in the heart of",
+        "groundbreaking",
+        "renowned",
+        "featuring",
+        "diverse array"
+      ],
+      "matchable": [
+        "boasts a",
+        "vibrant",
+        "profound",
+        "enhancing",
+        "showcasing",
+        "exemplifies",
+        "nestled",
+        "groundbreaking",
+        "renowned",
+        "diverse array"
+      ],
+      "contextual": [],
+      "reference_only": ["rich", "commitment to", "natural beauty", "in the heart of", "featuring"]
+    },
+    {
+      "section": "Vague attributions and overgeneralization of opinions",
+      "path": ["Content", "Vague attributions and overgeneralization of opinions"],
+      "box": 1,
+      "tier": "weak",
+      "terms": [
+        "Industry reports",
+        "Observers have cited",
+        "Experts argue",
+        "Some critics argue",
+        "several sources/publications (when only few sources are cited)",
+        "such as (before exhaustive word lists)"
+      ],
+      "matchable": [
+        "Industry reports",
+        "Observers have cited",
+        "Experts argue",
+        "Some critics argue"
+      ],
+      "contextual": [
+        {
+          "term": "several sources/publications",
+          "note": "when only few sources are cited"
+        },
+        {
+          "term": "such as",
+          "note": "before exhaustive word lists"
+        }
+      ],
+      "reference_only": []
+    },
+    {
+      "section": "Outline-like conclusions about challenges and future prospects",
+      "path": ["Content", "Outline-like conclusions about challenges and future prospects"],
+      "box": 1,
+      "tier": "weak",
+      "terms": [
+        "Despite its... faces several challenges...",
+        "Despite these challenges",
+        "Challenges and Legacy",
+        "Future Outlook"
+      ],
+      "matchable": ["Despite these challenges", "Challenges and Legacy", "Future Outlook"],
+      "contextual": [],
+      "reference_only": ["Despite its... faces several challenges..."]
+    },
+    {
+      "section": "High density of \"AI vocabulary\" words",
+      "path": ["Language and grammar", "High density of \"AI vocabulary\" words"],
+      "box": 1,
+      "tier": "weak",
+      "terms": [
+        "Additionally (especially beginning a sentence)",
+        "align with",
+        "boasts (meaning \"has\")",
+        "bolstered",
+        "crucial",
+        "deep dive",
+        "delve",
+        "emphasizing",
+        "enduring",
+        "enhance",
+        "fostering",
+        "garner",
+        "highlight (as a verb)",
+        "interplay",
+        "intricate/intricacies",
+        "key (as an adjective)",
+        "landscape (as an abstract noun)",
+        "meticulous/meticulously",
+        "pivotal",
+        "robust",
+        "showcase",
+        "tapestry (as an abstract noun)",
+        "testament",
+        "underscore (as a verb)",
+        "valuable",
+        "vibrant"
+      ],
+      "matchable": [
+        "align with",
+        "bolstered",
+        "crucial",
+        "deep dive",
+        "delve",
+        "emphasizing",
+        "enduring",
+        "enhance",
+        "fostering",
+        "garner",
+        "interplay",
+        "pivotal",
+        "robust",
+        "showcase",
+        "testament",
+        "valuable",
+        "vibrant"
+      ],
+      "contextual": [
+        {
+          "term": "Additionally",
+          "note": "especially beginning a sentence"
+        },
+        {
+          "term": "boasts",
+          "note": "meaning \"has\""
+        },
+        {
+          "term": "highlight",
+          "note": "as a verb"
+        },
+        {
+          "term": "key",
+          "note": "as an adjective"
+        },
+        {
+          "term": "landscape",
+          "note": "as an abstract noun"
+        },
+        {
+          "term": "tapestry",
+          "note": "as an abstract noun"
+        },
+        {
+          "term": "underscore",
+          "note": "as a verb"
+        }
+      ],
+      "reference_only": ["intricate/intricacies", "meticulous/meticulously"]
+    },
+    {
+      "section": "Avoidance of basic copulatives (\"is\"/\"are\" phrases)",
+      "path": ["Language and grammar", "Avoidance of basic copulatives (\"is\"/\"are\" phrases)"],
+      "box": 1,
+      "tier": "strong",
+      "terms": [
+        "serves as/stands as/marks/functions as/operates as/represents [a]",
+        "boasts/features/maintains/offers [a]",
+        "refers to"
+      ],
+      "matchable": ["refers to"],
+      "contextual": [],
+      "reference_only": [
+        "serves as/stands as/marks/functions as/operates as/represents [a]",
+        "boasts/features/maintains/offers [a]"
+      ]
+    },
+    {
+      "section": "Vague expression of connection or association",
+      "path": ["Language and grammar", "Vague expression of connection or association"],
+      "box": 1,
+      "tier": "strong",
+      "terms": [
+        "in connection with/to ...",
+        "connected with/to",
+        "in association with ...",
+        "associated with"
+      ],
+      "matchable": ["associated with"],
+      "contextual": [],
+      "reference_only": [
+        "in connection with/to ...",
+        "connected with/to",
+        "in association with ..."
+      ]
+    },
+    {
+      "section": "Collaborative communication",
+      "path": ["Communication intended for the user", "Collaborative communication"],
+      "box": 1,
+      "tier": "strong",
+      "terms": [
+        "I hope this helps",
+        "Of course!",
+        "Certainly!",
+        "You're absolutely right!",
+        "Would you like...",
+        "is there anything else",
+        "let me know",
+        "more detailed breakdown",
+        "here is a"
+      ],
+      "matchable": [
+        "I hope this helps",
+        "is there anything else",
+        "let me know",
+        "more detailed breakdown",
+        "here is a"
+      ],
+      "contextual": [],
+      "reference_only": [
+        "Of course!",
+        "Certainly!",
+        "You're absolutely right!",
+        "Would you like..."
+      ]
+    },
+    {
+      "section": "Knowledge-cutoff disclaimers and speculation about gaps in sources",
+      "path": [
+        "Before creating a real Wikipedia page",
+        "Knowledge-cutoff disclaimers and speculation about gaps in sources"
+      ],
+      "box": 1,
+      "tier": "strong",
+      "terms": [
+        "Up to my last training update",
+        "as of my last knowledge update",
+        "While specific details are limited/scarce...",
+        "not widely available/documented/disclosed",
+        "...in the provided/available sources / search results...",
+        "based on available information"
+      ],
+      "matchable": [
+        "Up to my last training update",
+        "as of my last knowledge update",
+        "based on available information"
+      ],
+      "contextual": [],
+      "reference_only": [
+        "While specific details are limited/scarce...",
+        "not widely available/documented/disclosed",
+        "...in the provided/available sources / search results..."
+      ]
+    },
+    {
+      "section": "Didactic disclaimers (November 2022–2024)",
+      "path": ["Historical indicators", "Didactic disclaimers (November 2022–2024)"],
+      "box": 1,
+      "tier": "historical",
+      "terms": [
+        "it's important/critical/crucial to note/remember/consider",
+        "worth noting",
+        "may vary"
+      ],
+      "matchable": ["worth noting"],
+      "contextual": [],
+      "reference_only": ["it's important/critical/crucial to note/remember/consider", "may vary"]
+    },
+    {
+      "section": "Section summaries",
+      "path": ["Historical indicators", "Section summaries"],
+      "box": 1,
+      "tier": "historical",
+      "terms": ["In summary", "In conclusion", "Overall"],
+      "matchable": ["In summary", "In conclusion"],
+      "contextual": [],
+      "reference_only": ["Overall"]
+    },
+    {
+      "section": "Prompt refusal",
+      "path": ["Historical indicators", "Prompt refusal"],
+      "box": 1,
+      "tier": "historical",
+      "terms": [
+        "as an AI language model",
+        "as a large language model",
+        "I cannot offer medical advice, but I can...",
+        "I'm sorry"
+      ],
+      "matchable": ["as an AI language model", "as a large language model", "I'm sorry"],
+      "contextual": [],
+      "reference_only": ["I cannot offer medical advice, but I can..."]
+    }
+  ]
+}

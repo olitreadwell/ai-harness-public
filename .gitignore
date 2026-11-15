@@ -1,0 +1,10 @@
+.DS_Store
+.skill-lock.json
+__pycache__/
+*.pyc
+state/
+
+.removed-skills/
+
+# Local development link into the open-data worktree while that skill is in review.
+skills/data-visualisation-audit

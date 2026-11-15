@@ -1,0 +1,19 @@
+# Per-repo audit configuration. Copy to the repository root as .audit.toml.
+
+[project]
+repo = "owner/name"
+base_url = "https://example.com"
+start_command = ""
+ready_url = ""
+
+[audit]
+checklists = ["frontend", "performance", "design"]
+paths = ["/"]
+viewports = ["390x844", "1440x1000"]
+color_schemes = ["light", "dark"]
+max_issues = 10
+auth_env = ""
+
+[issues]
+labels = ["ready-for-agent", "audit:frontend-checklist"]
+human_label = "ready-for-human"
